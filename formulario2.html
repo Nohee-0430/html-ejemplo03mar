@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Ejemplo 2 : Formularios</h1>
+    </header>
+    <nav>
+        <a href="formulario1.html">Formulario 1</a>
+        <a href="formulario2.html">Formulario 2</a>
+        <a href="formulario3.html">Formulario 3</a>
+        <a href="formulario4.html">Formulario 4</a>
+    </nav>
+    <main>
+        <h2>Datos Generales</h2>
+        <form action="index.html" width="400.px">
+            <label for="txtEmail">Correo Electrónico:</label>
+            <input type="email" name="txtEmail" id="txtEmail" placeholder="Correo personal">
+            <br>
+            <label for="txtNombre">Nombre:</label>
+            <input type="text" name="txtNombre" id="txtNombre" placeholder="Nombre(s)">
+            <br>
+            <label for="txtApellido">Apellido:</label>
+            <input type="text" name="txtApellido" id="txtApellido" placeholder="Apellido(s)">
+            <br>
+            <label for="dtFechaNacimiento">Fecha de Nacimiento</label>
+            <input type="date" name="dtFechaNacimiento" id="dtFechaNacimiento">
+            <br>
+            <label for="numEdad">Edad:</label>
+            <input type="number" name="numEdad:" id="numEdad:" min="0" max="125">
+            <br>
+            <label for="lstEstadoCivil">Estado Civil</label>
+            <select name="lstEstadoCivil" id="lstEstadoCivil">
+                <option value="1">Soltero(a)</option>
+                <option value="2">Casado(a)</option>
+                <option value="3">Divorciado(a)</option>
+                <option value="4">Unión de hecho</option>
+                <option value="5">Otro</option>
+            </select>
+            <br>
+            <label for="optGenero">Género</label>
+            <label for="optGeneroFemenino">Femenino</label>
+            <input type="radio" name="optGenero" id="optGeneroFemenino">
+            <label for="optGeneroMasculino">Masculino:</label>
+            <input type="radio" name="optGenero" id="optGeneroMasculino">
+            <br>
+            <label for="optNivelAcademico">Nivel Académico</label> 
+            <br>
+            <label for="optNivelSinEstudios">Sin Estudios</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelSinEstudios">
+            <label for="optNivelPrimaria">Primaria</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelPrimaria">
+            <label for="optNivelBasico">Básico</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelBasico">
+            <label for="optNivelDiversificado">Diversificado</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelDiversificado">
+            <label for="optNivelTecnico">Técnico</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelTecnico">
+            <label for="optNivelLicentiatura">Licenciatura</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelLicentiatura">
+            <label for="optNivelPostgrado">Postgrado</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelPostgrado">
+            <label for="optNivelMaestria">Maestría</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelMaestria">
+            <label for="optNivelDoctorado">Doctorado</label>
+            <input type="radio" name="optNivelAcademico" id="optNivelDoctorado">
+            <br>
+            <button type="submit">Guardar Datos</button>
+        </form>
+    </main>
+</body>
+</html>
